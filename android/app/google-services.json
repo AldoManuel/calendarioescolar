@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "193457372663",
+    "firebase_url": "https://calendario-escolar-9f8e5-default-rtdb.firebaseio.com",
+    "project_id": "calendario-escolar-9f8e5",
+    "storage_bucket": "calendario-escolar-9f8e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193457372663:android:c225bff95dd8a9a43102f2",
+        "android_client_info": {
+          "package_name": "com.example.studeo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhGnzq-9rveSluzoop3j8P6bGjbDalvxA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
